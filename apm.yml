@@ -1,0 +1,7 @@
+name: scratch-coding-skills
+version: 1.0.0
+description: Coding pattern skills for Scratch — sprite library, custom costumes, multi-sprite drawing, storytelling messaging. Builds on yokobond/scratch-skills.
+license: MIT
+dependencies:
+  apm:
+    - yokobond/scratch-skills
